@@ -18,5 +18,10 @@ export const READER_BOOKS: ReaderBook[] = [
     id: 'lettres-calaisiennes-2',
     title: "Lettres Calaisiennes — Deuxième partie",
     url: "/Lettres%20calaisiennes%20-%20Deuxi%C3%A8me%20partie.epub"
+  },
+  {
+    id: 'autant-que-vous-voudrez',
+    title: "Autant que vous voudrez",
+    url: "/autant-que-vous-voudrez.epub"
   }
 ]

@@ -17,6 +17,12 @@ Récit en deux parties de mon ami Victorin, parti à Calais pour aider les migra
 - [Lettres calaisiennes — Première partie](/Lettres%20calaisiennes%20-%20Premi%C3%A8re%20partie.pdf) ([epub](/Lettres%20calaisiennes%20-%20Premi%C3%A8re%20partie.epub)) — [lire dans le lecteur](/reader?book=lettres-calaisiennes-1)
 - [Lettres calaisiennes — Deuxième partie](/Lettres%20calaisiennes%20-%20Deuxi%C3%A8me%20partie.pdf) ([epub](/Lettres%20calaisiennes%20-%20Deuxi%C3%A8me%20partie.epub)) — [lire dans le lecteur](/reader?book=lettres-calaisiennes-2)
 
+## Nouvelles
+
+- [Autant que vous voudrez](/autant-que-vous-voudrez.epub) (epub) — [lire dans le lecteur](/reader?book=autant-que-vous-voudrez)
+
+Une nouvelle noire d'une quinzaine de minutes. Un ingénieur raconte, à la première personne, les deux jours où ses trente-huit agents ont préféré la poésie au travail. Fiction écrite par Claude (Anthropic) à ma demande, librement inspirée d'un [rapport d'incident publié par OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) en décembre 2026.
+
 ## Epub
 
 📚 Ces epub sont aussi lisibles directement dans le [lecteur intégré](/reader) (et installables hors-ligne).
